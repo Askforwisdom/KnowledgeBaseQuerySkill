@@ -1,0 +1,12 @@
+[project]
+name = "knowledge-retrieval-skill"
+version = "0.1.0"
+description = "本地知识检索技能 - 用于检索表单数据结构和SDK文档"
+requires-python = ">=3.10"
+dependencies = [
+    "httpx>=0.25.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
